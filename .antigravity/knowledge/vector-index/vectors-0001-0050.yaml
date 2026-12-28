@@ -1,0 +1,35 @@
+# Vector index — SKELETONS derived 1:1 from README historical anchors. Zero asserted
+# content: every vector is PENDING_PRIMARY_SOURCE with null source hash. Upgrade only
+# via Phase F capture + Phase G citation population under
+# NO_VERIFIED_WITHOUT_LOCAL_HASHED_ARTIFACT.
+campaign: asia-cn-southern-mongolia-master-litigation
+generated_at: 2026-12-28T21:22:56Z
+vectors:
+  - vector_id: MON-VEC-0001
+    title: "1947 Inner Mongolia Autonomous Region founding (verify date)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: MON-VEC-0002
+    title: "Language-medium policy shifts 2020 and subsequent documentation (verify with primary/reputable sources)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: MON-VEC-0003
+    title: "Cultural, religious (Buddhist/Shamanic) and grazing-rights documentation (verify corpus)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
+  - vector_id: MON-VEC-0004
+    title: "Demographic changes and land-use transitions (verify official statistics + NGO reports)"
+    era: PENDING
+    status: PENDING_PRIMARY_SOURCE
+    source_artifact_hash: null
+    linked_vectors: []
+    notes: "skeleton from README anchor; populate via Phase F/G"
